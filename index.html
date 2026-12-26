@@ -1,0 +1,29 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>انباری</title><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#0b5ed7">
+<style>
+@font-face{font-family:V;src:url(font.woff2);font-weight:100 900}
+:root{--a:#0b8fc9;--g:linear-gradient(105deg,#0b91d4,#14ad73);--bg:#fff;--c:#f1f5f8;--t:#000;--l:#cfd8e0}
+[data-mode=dark]{--bg:#000;--c:#171b20;--t:#fff;--l:#343c45}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:17px/1.8 V,Tahoma,sans-serif;padding-bottom:calc(100px + env(safe-area-inset-bottom))}
+header{position:sticky;top:0;z-index:2;background:var(--g);color:#fff;padding:calc(8px + env(safe-area-inset-top)) 14px 8px;display:flex;gap:10px;align-items:center}
+header img{width:52px;height:52px;background:#fff;border-radius:12px}header b{font-size:21px;flex:1}#clock{font-size:13px;text-align:left}
+main{padding:12px;max-width:700px;margin:auto}
+input,select,button{font:inherit;width:100%;min-height:50px;border-radius:12px;border:1px solid var(--l);background:var(--bg);color:var(--t);padding:6px 12px;margin:5px 0}
+button{background:var(--g);color:#fff;border:0;font-weight:bold}button.s{background:var(--c);color:var(--t);border:1px solid var(--l)}
+.row{display:flex;gap:8px}.row>*{flex:1}
+.card{background:var(--c);border-radius:14px;padding:12px;margin:10px 0}
+.big{min-height:110px;font-size:19px}.big i{display:block;font-size:40px;font-style:normal}
+nav{position:fixed;z-index:3;bottom:calc(10px + env(safe-area-inset-bottom));left:10px;right:10px;max-width:600px;margin:auto;display:flex;gap:2px;padding:6px;background:var(--c);border:1px solid var(--l);border-radius:26px;box-shadow:0 6px 24px #0004}
+nav button{background:none;color:var(--t);margin:0;border-radius:20px;font-size:12px;font-weight:500;padding:8px 0}nav svg{display:block;margin:auto;width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tabs button.on,nav button.on{background:var(--g);color:#fff}
+label{display:block;font-size:14px}
+.kpi{display:grid;grid-template-columns:1fr 1fr;gap:8px}.kpi div{background:var(--c);border-radius:16px;padding:10px;text-align:center}.kpi b{display:block;font-size:28px;color:var(--a)}
+.bar{height:12px;border-radius:8px;background:var(--g);min-width:4px}
+#cal{position:fixed;inset:0;z-index:5;background:#0008;display:flex;align-items:center;justify-content:center;padding:12px}#cal[hidden]{display:none}#cal>div{background:var(--bg);border-radius:20px;padding:12px;width:100%;max-width:380px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;text-align:center}.days button{min-height:42px;padding:0;margin:0}
+footer{text-align:center;font-size:13px;opacity:.7;margin:20px}
+</style></head><body>
+<header><img src="icon-192.png" alt=""><b>انباری <small style="font-size:13px;font-weight:400;white-space:nowrap">(مدیریت انبار)</small></b><div id="clock"></div></header>
+<main id="m"></main><footer>طراحی و توسعه: skdashboard</footer><nav id="n"></nav><div id="cal" hidden></div>
+<script src="xlsx.full.min.js"></script><script src="app.js"></script></body></html>
